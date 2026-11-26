@@ -1,0 +1,24 @@
+name: oyun_pim_cekme
+description: "Pim Çekme – Bulmaca ve Sayı merkez uygulamasının oyunu."
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ">=3.6.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  studio_core:
+    git:
+      url: https://github.com/taktemurr-ops/studio-core
+      ref: 8cb935c63a86ca3e5fb38758edd5bb8ec44dccdd
+  bulmaca_motoru:
+    git:
+      url: https://github.com/taktemurr-ops/bulmaca-motoru
+      ref: 883c66882a11617bc952311f7638dcac65cca5b1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
