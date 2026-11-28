@@ -12,11 +12,11 @@ dependencies:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: 8cb935c63a86ca3e5fb38758edd5bb8ec44dccdd
+      ref: 27330cd30b8fbedd4d33cf8cb781cd3bb8376dd8
   bulmaca_motoru:
     git:
       url: https://github.com/taktemurr-ops/bulmaca-motoru
-      ref: 883c66882a11617bc952311f7638dcac65cca5b1
+      ref: 750d40cb752a843492cf1cee1bd2a7fc2e0a8bf4
 
 dev_dependencies:
   flutter_test:
